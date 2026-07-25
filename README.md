@@ -1,4 +1,4 @@
-# 🏠 House Price Prediction Dashboard (Pakistan Edition)
+#  House Price Prediction Dashboard (Pakistan Edition)
 
 An AI-powered house price prediction web application built with **Python**, **Scikit-learn**, **Streamlit**, and **Plotly**. The project predicts residential property prices using a Machine Learning regression model and presents the results through an interactive dashboard designed for the Pakistani real estate market.
 
@@ -206,7 +206,7 @@ AI & Machine Learning Developer
 
 LinkedIn: https://www.linkedin.com/in/taqadus-sana/
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/taqadussana
 
 ---
 
