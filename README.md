@@ -1,19 +1,20 @@
-#  House Price Prediction Dashboard (Pakistan Edition)
+# House Price Prediction Dashboard
 
-An AI-powered house price prediction web application built with **Python**, **Scikit-learn**, **Streamlit**, and **Plotly**. The project predicts residential property prices using a Machine Learning regression model and presents the results through an interactive dashboard designed for the Pakistani real estate market.
+An end-to-end Machine Learning web application built with **Python**, **Scikit-learn**, **Streamlit**, and **Plotly**. This project demonstrates the complete ML workflow, including data preprocessing, model training, evaluation, and deployment through an interactive dashboard. The application predicts house prices using a **Random Forest Regression** model and presents the results in a modern interface tailored for the Pakistani real estate market.
 
-**Live Demo:** https://house-price-predictt.streamlit.app/
+🔗 **Live Demo:** https://house-price-predictt.streamlit.app/
 
 ---
 
-## Features
+# Features
 
-- Machine Learning-based house price prediction
+- End-to-end Machine Learning pipeline
+- House price prediction using Random Forest Regression
 - Interactive Streamlit dashboard
 - Pakistan-specific property locations
 - Plot size selection (Marla & Kanal)
 - Real-time price prediction
-- Interactive visualizations using Plotly
+- Interactive visualizations with Plotly
 - Feature importance analysis
 - Model performance metrics (R², MAE, RMSE)
 - Downloadable prediction report
@@ -21,7 +22,7 @@ An AI-powered house price prediction web application built with **Python**, **Sc
 
 ---
 
-## Technologies Used
+# Technologies Used
 
 - Python
 - Streamlit
@@ -33,16 +34,13 @@ An AI-powered house price prediction web application built with **Python**, **Sc
 
 ---
 
-## Dashboard Preview
+# Dashboard Preview
 
-<img width="100%" src="images/dashboard.png">
-
-*<img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/8cee3951-e263-4859-a92d-07155c16ea7b" />
-*
+<img width="1917" height="967" alt="Dashboard" src="https://github.com/user-attachments/assets/8cee3951-e263-4859-a92d-07155c16ea7b"/>
 
 ---
 
-## Project Structure
+# Project Structure
 
 ```text
 House-Price-Prediction/
@@ -58,19 +56,21 @@ House-Price-Prediction/
 
 ---
 
-## Machine Learning Model
+# Machine Learning Model
 
-The application uses a **Random Forest Regressor** to estimate property prices.
+The application uses a **Random Forest Regressor** to estimate residential property prices.
 
-The workflow includes:
+The project demonstrates a complete machine learning workflow:
 
 - Data preprocessing
+- Feature selection
 - Model training
 - Prediction generation
 - Model evaluation
 - Feature importance visualization
+- Interactive deployment using Streamlit
 
-Performance metrics displayed inside the dashboard include:
+The dashboard displays key evaluation metrics, including:
 
 - R² Score
 - Mean Absolute Error (MAE)
@@ -78,47 +78,40 @@ Performance metrics displayed inside the dashboard include:
 
 ---
 
-## Running the Project Locally
+# Running the Project Locally
 
-### 1. Clone the repository
+## 1. Clone the repository
 
 ```bash
 git clone https://github.com/yourusername/House-Price-Prediction.git
-
 cd House-Price-Prediction
 ```
 
----
-
-### 2. Create a virtual environment
+## 2. Create a virtual environment
 
 ```bash
 python -m venv venv
 ```
 
-Windows:
+### Windows
 
 ```bash
 venv\Scripts\activate
 ```
 
-macOS/Linux:
+### macOS/Linux
 
 ```bash
 source venv/bin/activate
 ```
 
----
-
-### 3. Install dependencies
+## 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
-
-### 4. Train the model
+## 4. Train the model
 
 ```bash
 python train_model.py
@@ -126,12 +119,10 @@ python train_model.py
 
 This generates:
 
-- model.pkl
-- metrics.json
+- `model.pkl`
+- `metrics.json`
 
----
-
-### 5. Launch the application
+## 5. Launch the application
 
 ```bash
 streamlit run app_pakistan.py
@@ -145,17 +136,17 @@ http://localhost:8501
 
 ---
 
-## Deployment
+# Deployment
 
 The application is deployed using **Streamlit Community Cloud**.
 
 To deploy your own copy:
 
 1. Push the project to GitHub.
-2. Visit Streamlit Community Cloud.
+2. Open Streamlit Community Cloud.
 3. Connect your GitHub account.
 4. Select your repository.
-5. Set the main file as:
+5. Set the main file to:
 
 ```text
 app_pakistan.py
@@ -165,51 +156,52 @@ app_pakistan.py
 
 ---
 
-## How It Works
+# How It Works
 
 1. Select a property location.
-2. Choose the plot size.
-3. Adjust house features.
+2. Choose a plot size.
+3. Adjust the house features.
 4. Click **Predict Price**.
-5. View the predicted property value.
+5. View the estimated property price.
 6. Explore feature importance.
 7. Download the prediction report.
 
 ---
 
-## Future Improvements
+# Future Improvements
 
-- Live property listing integration
-- Deep Learning models
-- Interactive maps
+- Integration with live property listing APIs
+- Deep Learning-based prediction models
+- Interactive location maps
 - Mortgage affordability calculator
-- Price trend forecasting
+- Historical price trend forecasting
 - User authentication
-- Database support
-- API integration
+- Database integration
+- REST API support
 
 ---
 
-## Disclaimer
+# Disclaimer
 
-This application is intended for educational and portfolio purposes.
+This project is a **portfolio demonstration** created to showcase an end-to-end Machine Learning application. It was **not developed for commercial property valuation or production use**.
 
-The model is trained using publicly available housing data and demonstrates the complete Machine Learning workflow. It should not be considered a substitute for professional real estate valuation.
+The underlying model is trained on a publicly available housing dataset rather than real Pakistani real estate data. Pakistani locations, plot sizes, currency formatting, and dashboard elements have been added to create a localized user experience for demonstration purposes.
+
+Predictions generated by this application are illustrative only and should **not** be used for real estate investment decisions, property valuation, or financial planning.
 
 ---
 
-## Author
+# Author
 
 **Taqadus Sana**
 
 AI & Machine Learning Developer
 
-LinkedIn: https://www.linkedin.com/in/taqadus-sana/
-
-GitHub: https://github.com/taqadussana
+- LinkedIn: https://www.linkedin.com/in/taqadus-sana/
+- GitHub: https://github.com/taqadussana
 
 ---
 
-## License
+# License
 
 This project is licensed under the MIT License.
