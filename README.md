@@ -37,7 +37,8 @@ An AI-powered house price prediction web application built with **Python**, **Sc
 
 <img width="100%" src="images/dashboard.png">
 
-*(Replace this image with a screenshot of your application.)*
+*<img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/8cee3951-e263-4859-a92d-07155c16ea7b" />
+*
 
 ---
 
