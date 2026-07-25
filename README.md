@@ -1,123 +1,214 @@
-# House Price Prediction Dashboard
+# 🏠 House Price Prediction Dashboard (Pakistan Edition)
 
-An AI-powered house price prediction app built with **Streamlit**, **Scikit-learn**, and **Plotly**.
-Includes a dark, professional UI, model accuracy display, feature importance chart, a
-neighborhood profile selector, an animated price gauge, and a downloadable prediction report.
+An AI-powered house price prediction web application built with **Python**, **Scikit-learn**, **Streamlit**, and **Plotly**. The project predicts residential property prices using a Machine Learning regression model and presents the results through an interactive dashboard designed for the Pakistani real estate market.
+
+**Live Demo:** https://house-price-predictt.streamlit.app/
+
+---
 
 ## Features
 
--  Modern dark dashboard UI
--  Neighborhood / area profile selector (auto-fills realistic inputs)
--  Live model accuracy metrics (R², MAE, RMSE)
--  Interactive feature-importance chart
--  Animated price gauge
--  Downloadable prediction report (.txt)
+- Machine Learning-based house price prediction
+- Interactive Streamlit dashboard
+- Pakistan-specific property locations
+- Plot size selection (Marla & Kanal)
+- Real-time price prediction
+- Interactive visualizations using Plotly
+- Feature importance analysis
+- Model performance metrics (R², MAE, RMSE)
+- Downloadable prediction report
+- Responsive and modern user interface
+
+---
+
+## Technologies Used
+
+- Python
+- Streamlit
+- Scikit-learn
+- Pandas
+- NumPy
+- Plotly
+- Joblib
+
+---
+
+## Dashboard Preview
+
+<img width="100%" src="images/dashboard.png">
+
+*(Replace this image with a screenshot of your application.)*
+
+---
 
 ## Project Structure
 
-```
+```text
 House-Price-Prediction/
 │
-├── app.py               # Streamlit dashboard (US / dark green-gold theme)
-├── app_pakistan.py       # Pakistan-localized version (PKR, Marla/Kanal, local areas)
-├── train_model.py        # Trains and saves the model + metrics
-├── house_data.csv        # Dataset
-├── model.pkl             # Trained model (generated)
-├── metrics.json           # Accuracy + feature importance (generated)
+├── app_pakistan.py          # Streamlit dashboard
+├── train_model.py           # Model training script
+├── house_data.csv           # Dataset
+├── model.pkl                # Trained model
+├── metrics.json             # Model evaluation metrics
 ├── requirements.txt
 └── README.md
 ```
 
-### Pakistan Edition (`app_pakistan.py`)
+---
 
-Same trained model underneath, but repackaged for a Pakistani client demo:
+## Machine Learning Model
 
-- Prices shown in **PKR (Lac / Crore)** instead of USD
-- Area selector uses real Pakistani localities: DHA Lahore/Karachi, Bahria Town,
-  F-7/F-8 Islamabad, Clifton, Gulberg, Model Town, Gulshan-e-Iqbal, Old City areas
-- **Plot Size selector** (5 Marla / 7 Marla / 10 Marla / 1 Kanal / 2 Kanal) scales
-  the estimate the way real listings do
-- Field labels reworded for local context (e.g. "School Quality Index",
-  "Main Road / Highway Access", "Community Development Index")
-- The USD→PKR exchange rate is a constant near the top of the file
-  (`USD_TO_PKR`) — update it to the current rate before a client demo
+The application uses a **Random Forest Regressor** to estimate property prices.
 
-To run it, use the exact same steps as `app.py` but launch:
+The workflow includes:
+
+- Data preprocessing
+- Model training
+- Prediction generation
+- Model evaluation
+- Feature importance visualization
+
+Performance metrics displayed inside the dashboard include:
+
+- R² Score
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+
+---
+
+## Running the Project Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/House-Price-Prediction.git
+
+cd House-Price-Prediction
+```
+
+---
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+macOS/Linux:
+
+```bash
+source venv/bin/activate
+```
+
+---
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 4. Train the model
+
+```bash
+python train_model.py
+```
+
+This generates:
+
+- model.pkl
+- metrics.json
+
+---
+
+### 5. Launch the application
 
 ```bash
 streamlit run app_pakistan.py
 ```
 
-## Run Locally (VS Code)
-
-1. Open the folder in VS Code, then open a terminal in it.
-
-2. Create and activate a virtual environment:
-
-   ```bash
-   python -m venv venv
-   ```
-
-   Windows PowerShell:
-   ```bash
-   .\venv\Scripts\Activate.ps1
-   ```
-   Mac/Linux:
-   ```bash
-   source venv/bin/activate
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Train the model (creates `model.pkl` and `metrics.json`):
-
-   ```bash
-   python train_model.py
-   ```
-
-5. Run the app:
-
-   ```bash
-   streamlit run app.py
-   ```
-
-   It opens at `http://localhost:8501`.
-
-## Deploy for FREE on Streamlit Community Cloud
-
-1. Create a new GitHub repository (e.g. `house-price-prediction`).
-2. Push this whole folder to it — **make sure `model.pkl` and `metrics.json` are included**
-   (run `train_model.py` locally first so those files exist before pushing).
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/house-price-prediction.git
-   git push -u origin main
-   ```
-3. Go to https://share.streamlit.io and sign in with GitHub.
-4. Click **New app**.
-5. Select your repository and branch.
-6. Set the main file path to `app.py`.
-7. Click **Deploy**.
-
-In 1–2 minutes you'll get a public URL like:
+The application will open in your browser at:
 
 ```
-https://house-price-predict.streamlit.app
+http://localhost:8501
 ```
 
-Add that link to your Fiverr gig/portfolio, or take a few screenshots of the dashboard
-(gauge, charts, dark UI) for your gig gallery.
+---
 
-## Notes for Freelance Presentation
+## Deployment
 
-- Mention it's a **Random Forest Regression** model: clients recognize this as "real ML."
-- Show the R² score on the dashboard it's already visible as a metric card.
-- The neighborhood selector is a nice touch for demos: pick a preset, hit Predict, and the
-  gauge/report update live. it demos well in a 30-second video for your gig.
+The application is deployed using **Streamlit Community Cloud**.
+
+To deploy your own copy:
+
+1. Push the project to GitHub.
+2. Visit Streamlit Community Cloud.
+3. Connect your GitHub account.
+4. Select your repository.
+5. Set the main file as:
+
+```text
+app_pakistan.py
+```
+
+6. Click **Deploy**.
+
+---
+
+## How It Works
+
+1. Select a property location.
+2. Choose the plot size.
+3. Adjust house features.
+4. Click **Predict Price**.
+5. View the predicted property value.
+6. Explore feature importance.
+7. Download the prediction report.
+
+---
+
+## Future Improvements
+
+- Live property listing integration
+- Deep Learning models
+- Interactive maps
+- Mortgage affordability calculator
+- Price trend forecasting
+- User authentication
+- Database support
+- API integration
+
+---
+
+## Disclaimer
+
+This application is intended for educational and portfolio purposes.
+
+The model is trained using publicly available housing data and demonstrates the complete Machine Learning workflow. It should not be considered a substitute for professional real estate valuation.
+
+---
+
+## Author
+
+**Taqadus Sana**
+
+AI & Machine Learning Developer
+
+LinkedIn: https://www.linkedin.com/in/taqadus-sana/
+
+GitHub: https://github.com/yourusername
+
+---
+
+## License
+
+This project is licensed under the MIT License.
