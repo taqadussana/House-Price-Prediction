@@ -1,4 +1,4 @@
-# 🏠 House Price Prediction Dashboard
+# House Price Prediction Dashboard
 
 An AI-powered house price prediction app built with **Streamlit**, **Scikit-learn**, and **Plotly**.
 Includes a dark, professional UI, model accuracy display, feature importance chart, a
@@ -6,12 +6,12 @@ neighborhood profile selector, an animated price gauge, and a downloadable predi
 
 ## Features
 
-- 🎨 Modern dark dashboard UI
-- 📍 Neighborhood / area profile selector (auto-fills realistic inputs)
-- 📊 Live model accuracy metrics (R², MAE, RMSE)
-- 📈 Interactive feature-importance chart
-- 💵 Animated price gauge
-- 📥 Downloadable prediction report (.txt)
+-  Modern dark dashboard UI
+-  Neighborhood / area profile selector (auto-fills realistic inputs)
+-  Live model accuracy metrics (R², MAE, RMSE)
+-  Interactive feature-importance chart
+-  Animated price gauge
+-  Downloadable prediction report (.txt)
 
 ## Project Structure
 
@@ -117,7 +117,7 @@ Add that link to your Fiverr gig/portfolio, or take a few screenshots of the das
 
 ## Notes for Freelance Presentation
 
-- Mention it's a **Random Forest Regression** model — clients recognize this as "real ML."
-- Show the R² score on the dashboard — it's already visible as a metric card.
+- Mention it's a **Random Forest Regression** model: clients recognize this as "real ML."
+- Show the R² score on the dashboard it's already visible as a metric card.
 - The neighborhood selector is a nice touch for demos: pick a preset, hit Predict, and the
-  gauge/report update live — it demos well in a 30-second video for your gig.
+  gauge/report update live. it demos well in a 30-second video for your gig.
